@@ -1,0 +1,56 @@
+mysql_version	server_date
+9.6.0	2026-12-13
+id	title	total_copies	available_copies
+6	The C Programming Language	2	2
+id	title	total_copies	available_copies
+6	The C Programming Language	3	3
+rows_after_delete
+0
+id	name	phone	status
+4	CRUD Demo	+12025550105	INACTIVE
+id	isbn	title	author	category	available_copies
+3	9781492051961	Learning SQL	Alan Beaulieu	Databases	2
+book_titles	copies	available
+5	10	8
+id	status	title	name	issue_date	due_date
+2	ISSUED	Clean Code	Rohan Demo	2026-11-24	2026-12-08
+3	ISSUED	Introduction to Algorithms	Anika Demo	2026-12-10	2026-12-24
+id	title	name	due_date	days_overdue
+2	Clean Code	Rohan Demo	2026-12-08	5
+title	times_borrowed
+Clean Code	2
+Introduction to Algorithms	1
+Learning SQL	1
+name	loans
+Anika Demo	3
+Rohan Demo	1
+month	loans
+2026-10	1
+2026-11	2
+2026-12	1
+id	title
+5	Design Patterns
+4	Effective Java
+category	titles	copies
+Computer Science	1	2
+Databases	1	2
+Programming	1	2
+Software Engineering	2	4
+test	result
+Book CRUD	PASS
+test	result
+Member registration	PASS
+test	result
+Issue and inventory decrement	PASS
+test	result
+Unavailable book rejection	PASS
+test	result
+Return and inventory increment	PASS
+test	result
+Duplicate return rejection	PASS
+test	result
+Inactive member rejection	PASS
+test	result
+Return procedure rollback after inventory constraint failure	PASS
+test	result
+Seed report totals and inventory reconciliation	PASS

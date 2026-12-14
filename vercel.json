@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null, "buildCommand": "node -e \"process.exit(0)\"", "outputDirectory": "src/main/resources/web",
+  "rewrites": [{"source":"/api/:route((?!relay$).+)","destination":"/api/relay?route=:route"}],
+  "functions": {"api/relay.mjs": {"maxDuration": 90}}
+}

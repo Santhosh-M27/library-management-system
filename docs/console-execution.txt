@@ -1,0 +1,20 @@
+Library Management
+1 List books        2 Search books       3 Check availability
+4 Add book          5 Update book        6 Delete book
+7 List members      8 Register member    9 Update member
+10 Set membership   11 Issue book        12 Return book
+13 Reports          0 Exit
+
+Menu choice> Book[id=1, isbn=9780132350884, title=Clean Code, author=Robert C. Martin, category=Software Engineering, publisher=Prentice Hall, totalCopies=3, availableCopies=2]
+Book[id=5, isbn=9780201633610, title=Design Patterns, author=Erich Gamma et al., category=Software Engineering, publisher=Addison-Wesley, totalCopies=1, availableCopies=1]
+Book[id=4, isbn=9780134685991, title=Effective Java, author=Joshua Bloch, category=Programming, publisher=Addison-Wesley, totalCopies=2, availableCopies=2]
+Book[id=2, isbn=9780262046305, title=Introduction to Algorithms, author=Thomas H. Cormen et al., category=Computer Science, publisher=MIT Press, totalCopies=2, availableCopies=1]
+Book[id=3, isbn=9781492051961, title=Learning SQL, author=Alan Beaulieu, category=Databases, publisher=O'Reilly Media, totalCopies=2, availableCopies=2]
+Menu choice> Book ID> Book[id=1, isbn=9780132350884, title=Clean Code, author=Robert C. Martin, category=Software Engineering, publisher=Prentice Hall, totalCopies=3, availableCopies=2]
+Menu choice> 1 Inventory            2 Issued books         3 Overdue books
+4 Most borrowed        5 Most active members  6 Monthly loans
+7 Never borrowed       8 Category counts
+
+Report number> id | title | name | due_date | days_overdue
+2 | Clean Code | Rohan Demo | 2026-12-08 | 5
+Menu choice>

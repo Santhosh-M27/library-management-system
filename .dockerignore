@@ -1,0 +1,7 @@
+**
+!pom.xml
+!src/
+!src/**
+!database/
+!database/05_reporting_queries.sql
+!Dockerfile

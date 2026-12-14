@@ -1,0 +1,18 @@
+test	result
+Book CRUD	PASS
+test	result
+Member registration	PASS
+test	result
+Issue and inventory decrement	PASS
+test	result
+Unavailable book rejection	PASS
+test	result
+Return and inventory increment	PASS
+test	result
+Duplicate return rejection	PASS
+test	result
+Inactive member rejection	PASS
+test	result
+Return procedure rollback after inventory constraint failure	PASS
+test	result
+Seed report totals and inventory reconciliation	PASS

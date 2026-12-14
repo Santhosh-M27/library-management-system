@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123433">
+  <title>Library Desk</title>
+  <link rel="stylesheet" href="/library.css">
+  <script src="/library.js" defer></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 24 24"><path d="M12 7c-3-3-6-3-10-2v13c4-1 7-1 10 2 3-3 6-3 10-2V5c-4-1-7-1-10 2zm0 0v13"/></symbol>
+    <symbol id="overview" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="books" viewBox="0 0 24 24"><path d="M4 5h4v15H4zM8 4h5v16H8zM15 6l4-1 3 14-4 1z"/></symbol>
+    <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v2M16 5a3 3 0 0 1 0 6m3 9v-2a5 5 0 0 0-3-4"/></symbol>
+    <symbol id="loan" viewBox="0 0 24 24"><path d="M4 7h15l-4-4m4 4-4 4M20 17H5l4-4m-4 4 4 4"/></symbol>
+    <symbol id="reports" viewBox="0 0 24 24"><path d="M4 4v16h17M8 16v-5m5 5V7m5 9v-7"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="15" rx="2"/><path d="M8 3v6m8-6v6M4 11h16"/></symbol>
+  </svg>
+  <a class="skip-link" href="#work">Skip to content</a>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-icon"><svg class="icon"><use href="#logo"></use></svg></span><span>Library Desk</span></div>
+    <nav aria-label="Library sections">
+      <a href="#overview" data-view="overview"><svg class="icon"><use href="#overview"></use></svg>Overview</a>
+      <a href="#catalog" data-view="catalog"><svg class="icon"><use href="#books"></use></svg>Catalog</a>
+      <a href="#members" data-view="members"><svg class="icon"><use href="#users"></use></svg>Members</a>
+      <a href="#circulation" data-view="circulation"><svg class="icon"><use href="#loan"></use></svg>Circulation</a>
+      <a href="#reports" data-view="reports"><svg class="icon"><use href="#reports"></use></svg>Reports</a>
+    </nav>
+    <div class="connection" id="connection"><span></span> Connecting to library</div>
+  </aside>
+  <main id="work" tabindex="-1">
+    <header id="page-header" class="page-header"></header>
+    <div id="notification" class="notification" role="status" aria-live="polite" hidden></div>
+    <section id="content" aria-label="Library workspace" aria-busy="true"><div class="panel empty">Loading library records…</div></section>
+  </main>
+  <dialog id="editor" aria-labelledby="editor-title"></dialog>
+</body>
+</html>

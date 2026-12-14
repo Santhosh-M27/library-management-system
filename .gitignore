@@ -1,0 +1,5 @@
+target/
+.env
+*.log
+/INTERVIEW_GUIDE.md
+.vercel/
